@@ -1,0 +1,2 @@
+ALKEARS PORTAL v3.8
+Academic events + automatic compact player-note generator (max 2,000 chars)
